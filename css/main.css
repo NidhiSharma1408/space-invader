@@ -1,250 +1,260 @@
 * {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+}
+
+html::before {
+	content: "";
+	position: fixed;
+	inset: -10px;
+	background: url("../images/background.png") center / cover repeat-x;
+	filter: blur(4px);
+	z-index: -1;
+	pointer-events: none;
+	animation: animatedBackground 60s linear infinite;
 }
 
 #menu_bg {
-  background-image: url("../images/background.gif");
-  background-repeat: no-repeat;
-  background-size: cover;
+	background-image: url("../images/background.gif");
+	background-repeat: no-repeat;
+	background-size: cover;
 }
 #container {
-  position: absolute;
-  top: 10%;
-  left: 25%;
-  width: 50vw;
-  height: fit-content;
-  border: 2px double #ffffff;
+	position: absolute;
+	top: 10%;
+	left: 25%;
+	width: 50vw;
+	height: fit-content;
+	border: 2px double #ffffff;
 }
 
 #title {
-  font-size: 4.5rem;
-  text-align: center;
-  color: rgba(255, 0, 0, 0.6);
-  font-weight: 600;
+	font-size: 4.5rem;
+	text-align: center;
+	color: rgba(255, 0, 0, 0.6);
+	font-weight: 600;
 }
 
 #highScore {
-  font-size: 2.7rem;
-  margin-top: 30px;
-  margin-bottom: -50px;
-  text-align: center;
-  color: #ffffff;
+	font-size: 2.7rem;
+	margin-top: 30px;
+	margin-bottom: -50px;
+	text-align: center;
+	color: #ffffff;
 }
 
 #highestLevel {
-  font-size: 2.7rem;
-  margin-top: 70px;
-  margin-bottom: 30px;
-  text-align: center;
-  color: #ffffff;
+	font-size: 2.7rem;
+	margin-top: 70px;
+	margin-bottom: 30px;
+	text-align: center;
+	color: #ffffff;
 }
 
 #end {
-  font-size: 5rem;
-  text-align: center;
-  margin-top: 8%;
-  color: #ffffff;
+	font-size: 5rem;
+	text-align: center;
+	margin-top: 8%;
+	color: #ffffff;
 }
 
 #player_score {
-  text-align: center;
-  font-size: 2rem;
-  color: #ffffff;
+	text-align: center;
+	font-size: 2rem;
+	color: #ffffff;
 }
 
 #player_level {
-  text-align: center;
-  font-size: 2rem;
-  color: #ffffff;
+	text-align: center;
+	font-size: 2rem;
+	color: #ffffff;
 }
 .flex {
-  display: flex;
-  justify-content: center;
+	display: flex;
+	justify-content: center;
 }
 
 .effect {
-  margin: 0 50px;
+	margin: 0 50px;
 }
 
 img {
-  width: 50px;
-  float: left;
-  margin-left: 140px;
-  margin-right: -50px;
+	width: 50px;
+	float: left;
+	margin-left: 140px;
+	margin-right: -50px;
 }
 
 p {
-  color: #ffffff;
-  text-align: center;
-  font-size: 1.2rem;
+	color: #ffffff;
+	text-align: center;
+	font-size: 1.2rem;
 }
 
 ul {
-  margin-top: 10px;
+	margin-top: 10px;
 }
 
 ul li {
-  font-size: 2rem;
-  color: #ffffff;
-  text-align: center;
-  padding: 5px;
+	font-size: 2rem;
+	color: #ffffff;
+	text-align: center;
+	padding: 5px;
 }
 a {
-  color: #ffffff;
-  text-decoration: none;
+	color: #ffffff;
+	text-decoration: none;
 }
 
 .effect:hover i {
-  animation: spin 1s linear infinite;
-  color: blue;
+	animation: spin 1s linear infinite;
+	color: blue;
 }
 
 @keyframes spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
 }
 
 .effect {
-  transition: font-size 1s, font-weight 1s;
+	transition:
+		font-size 1s,
+		font-weight 1s;
 }
 .effect:hover {
-  font-size: 3rem;
-  font-weight: 500;
+	font-size: 3rem;
+	font-weight: 500;
 }
 
-#background {
-  height: 100vh;
-  width: 100vw;
-  background-image: url("../images/background.jpg");
-  /* background-size: cover;  */
-  position: relative;
-  background-repeat: repeat;
-  animation: animatedBackground 10s linear infinite reverse;
+#playarea {
+	height: 100vh;
+	width: 100vw;
+	position: relative;
+	z-index: 1;
 }
 
 #status {
-  display: flex;
-  justify-content: space-around;
-  font-size: 2rem;
-  color: #000000;
-  margin: 0px;
-  z-index: 3;
+	display: flex;
+	justify-content: space-around;
+	font-size: 2rem;
+	color: #000000;
+	margin: 0px;
+	z-index: 3;
 }
 
 #lives,
 #score,
 #level,
 #bullets {
-  padding: 5px;
-  color: white;
+	padding: 5px;
+	color: white;
 }
 
 #ship {
-  width: 50px;
-  height: 50px;
-  background-image: url("../images/hero.png");
-  position: absolute;
-  left: 10px;
-  z-index: 1;
+	width: 50px;
+	height: 50px;
+	background-image: url("../images/hero.png");
+	position: absolute;
+	left: 10px;
+	z-index: 1;
 }
 #weapons,
 #enemies,
 #enemy-weapons,
 #meteors {
-  height: 100vh;
-  width: 100vw;
-  position: absolute;
+	height: 100vh;
+	width: 100vw;
+	position: absolute;
 }
 
 .weapon {
-  background-image: url("../images/missile1.png");
-  background-size: cover;
-  background-repeat: no-repeat;
-  width: 42px;
-  height: 15px;
-  position: absolute;
+	background-image: url("../images/missile1.png");
+	background-size: cover;
+	background-repeat: no-repeat;
+	width: 42px;
+	height: 15px;
+	position: absolute;
 }
 .enemy {
-  background-image: url("../images/enemy.png");
-  background-repeat: no-repeat;
-  width: 50px;
-  height: 50px;
-  position: absolute;
+	background-image: url("../images/enemy.png");
+	background-repeat: no-repeat;
+	width: 50px;
+	height: 50px;
+	position: absolute;
 }
 .boss {
-  background-image: url("../images/boss.png");
-  background-size: cover;
-  background-repeat: no-repeat;
-  width: 50px;
-  height: 50px;
-  position: absolute;
+	background-image: url("../images/boss.png");
+	background-size: cover;
+	background-repeat: no-repeat;
+	width: 50px;
+	height: 50px;
+	position: absolute;
 }
 .enemy-weapon {
-  background-image: url("../images/missile2.png");
-  background-repeat: no-repeat;
-  position: absolute;
-  height: 15px;
-  background-size: cover;
-  width: 42px;
+	background-image: url("../images/missile2.png");
+	background-repeat: no-repeat;
+	position: absolute;
+	height: 15px;
+	background-size: cover;
+	width: 42px;
 }
 @keyframes animatedBackground {
-  from {
-    background-position: 0 0;
-  }
-  to {
-    background-position: 100% 0;
-  }
+	from {
+		background-position-x: 0;
+	}
+	to {
+		background-position-x: -1920px;
+	}
 }
 
 .meteor {
-  background-image: url("../images/meteor3.png");
-  background-repeat: no-repeat;
-  width: 30px;
-  height: 30px;
-  position: absolute;
+	background-image: url("../images/meteor3.png");
+	background-repeat: no-repeat;
+	width: 30px;
+	height: 30px;
+	position: absolute;
 }
 #power_ups {
-  width: 50px;
-  height: 50px;
-  background-size: cover;
-  background-repeat: no-repeat;
-  position: absolute;
-  background-image: url("../images/fuel.png");
-  z-index: 1;
+	width: 50px;
+	height: 50px;
+	background-size: cover;
+	background-repeat: no-repeat;
+	position: absolute;
+	background-image: url("../images/fuel.png");
+	z-index: 1;
 }
 #game-over {
-  border: 2px solid white;
-  height: fit-content;
-  width: fit-content;
-  visibility: hidden;
-  z-index: 5;
-  background-image: url("../images/background.gif");
-  background-size: cover;
-  position: fixed;
-  top: 25%;
-  left: 25%;
+	border: 2px solid white;
+	height: fit-content;
+	width: fit-content;
+	visibility: hidden;
+	z-index: 5;
+	background-image: url("../images/background.gif");
+	background-size: cover;
+	position: fixed;
+	top: 25%;
+	left: 25%;
 }
 #game-over h1 {
-  margin: 10px;
-  text-align: center;
-  color: rgba(255, 0, 0, 0.6);
-  text-transform: uppercase;
-  font-size: 100px;
+	margin: 10px;
+	text-align: center;
+	color: rgba(255, 0, 0, 0.6);
+	text-transform: uppercase;
+	font-size: 100px;
 }
 #game-over ul {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  margin: 10px;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	margin: 10px;
 }
 
 span {
-  color: rgba(255, 0, 0, 1);
+	color: rgba(255, 0, 0, 1);
 }
